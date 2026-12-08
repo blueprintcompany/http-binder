@@ -1,6 +1,6 @@
 # BlueprintSoftware.HttpBinder
 
-Source-generated request binding for ASP.NET Core Minimal APIs.
+Source-generated request binding for ASP.NET Core Minimal APIs, which lacks full model binding of complex objects that traditional .NET hosting models cover (MVC, Razor Pages, Blazor).
 
 ```xml
 <PackageReference Include="BlueprintSoftware.HttpBinder" Version="2.0.1" />
